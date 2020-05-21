@@ -1,0 +1,29 @@
+UNIVERSITÉ GRENOBLE ALPES
+Master 1 WIC
+2019/2020
+DIALLO Mamadou 
+MIHALI Kristi
+
+
+Compte Rendu Projet Ter : Mise en place d’un site web pour la gestion de matériels au Fablab FabMSTIC.
+
+Rappel : Notre projet consiste à mettre en place un site web pour faciliter et optimiser la gestion de matériels (électroniques ou autres) au Fablab FabMSTIC (UGA), précisément le site devra permettre de répertorier les emprunts et les réalisés par le Fablab FabMSTIC avec les informations de l’emprunteur. 
+
+
+Dans le cadre du déroulement de notre projet tutoré nous avons effectué quatres réunions au total avec M. Germain LEMASSON entre Septembre 2019 et Janvier 2020 en plus des échanges que nous avons parfois par mail. 
+
+Pour parler de l’état d’avancement de notre projet est indiqué par les éléments suivants : 
+Nous avons terminé de mettre en place l’ensemble des formulaires nécessaires pour la réalisation des opérations de création, d’affichage, d’édition et de suppression des données de notre site web.  
+L’Analyse, la Conception et l’implémentation de la Base De Données.
+La Création, l’Affichage, l’Edition et la Suppression des Emprunteurs (CRUD). 
+La mise en place du CRUD pour les Types de matériels, Matériels, Emprunts est en cours de développement. 
+Il nous reste également à faire le CRUD pour les Utilisateurs du système (Administrateur et Gestionnaire).  
+Pour le côté Frontend il nous reste tout à faire actuellement nous avons juste mis en place une structure (Design) permettant de travailler facilement le côté Backend. 
+Nous n’avons pas encore avancé dans la documentation. 
+
+De manière générale tel est l’état d’avancement de notre projet. 
+
+Fait à SAINT MARTIN D’HÈRES,
+Le 08 Avril 2020,
+
+DIALLO Mamadou & MIHALI Kristi
