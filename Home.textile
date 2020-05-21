@@ -1,3 +1,5 @@
+ProjetTer : Création d'un Site Web pour la Gestion des Prêts de Matériels au Fablab FabMSTIC
+
 Etudiants en charge du ProjetTer : DIALLO Mamadou & MIHALI Kristi
 Domaine d'Etude : Informatique
 Niveau : Master 1 WIC
