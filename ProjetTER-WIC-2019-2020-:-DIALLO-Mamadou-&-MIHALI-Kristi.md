@@ -1,1 +1,0 @@
-Etudiants en charge du projet : DIALLO Mamadou & MIHALI Kristi
